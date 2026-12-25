@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chatgptclient",
+  "version": "${version}",
+  "name": "ChatGPT Client Ultimate",
+  "description": "Eigenständiger Fabric-Client mit konfigurierbarer GUI und erlaubten Client-QoL-Funktionen.",
+  "authors": ["ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.chatgptclient.ChatGPTClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
